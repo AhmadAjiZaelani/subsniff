@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+subsniff/__init__.py
+subsniff/__main__.py
+subsniff/scanner.py
+subsniff.egg-info/PKG-INFO
+subsniff.egg-info/SOURCES.txt
+subsniff.egg-info/dependency_links.txt
+subsniff.egg-info/entry_points.txt
+subsniff.egg-info/requires.txt
+subsniff.egg-info/top_level.txt
